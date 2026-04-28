@@ -1,0 +1,23 @@
+{
+  // Editor
+  "editor.fontFamily": "'Fira Code', JetBrains Mono, Menlo, Monaco, Courier New, monospace",
+  "editor.fontLigatures": true,
+  "editor.tabSize": 4,
+  "editor.rulers": [80,120],
+
+  // Explorer
+  "explorer.compactFolders": false,
+
+  // Workbench
+  "workbench.editor.labelFormat": "short",
+  "workbench.colorTheme": "Dracula Theme",
+  "workbench.iconTheme": "material-icon-theme",
+
+  // Terminal
+  "terminal.integrated.fontFamily": "MesloLGS NF",
+  "terminal.integrated.cursorStyle": "line",
+  "terminal.integrated.cursorBlinking": true,
+
+  // Files
+  "files.autoSave": "off",
+}
