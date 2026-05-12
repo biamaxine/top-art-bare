@@ -3,11 +3,11 @@
 // -----------------------------------------------------------------------------
 
 #include <stdio.h>
-#include "utils.h"
-#include "discentes.h"
-#include "cursos.h"
-#include "turmas.h"
-#include "relatorios.h"
+#include "src/utils.h"
+#include "src/discentes.h"
+#include "src/cursos.h"
+#include "src/turmas.h"
+#include "src/relatorios.h"
 
 int main() {
     inicializarDiscentes();
