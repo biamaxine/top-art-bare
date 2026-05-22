@@ -19,7 +19,7 @@ void inicializarCursos();
 void salvarCursos();
 void menuCursos();
 Curso* buscarCursoPorCodigo(int codigo);
-void incrementarParticipantesCurso(int codigo);
+int incrementarParticipantesCurso(int codigo);
 void decrementarParticipantesCurso(int codigo);
 
 extern Curso cursos[MAX_CURSOS];
